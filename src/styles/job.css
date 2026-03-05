@@ -1,0 +1,43 @@
+.job-container{
+  width:600px;
+  margin:60px auto;
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.job-container input,
+.job-container select{
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+  border:1px solid #ccc;
+  border-radius:5px;
+}
+
+.job-container button{
+  padding:10px 15px;
+  margin-top:10px;
+  background:#007bff;
+  color:white;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+table{
+  width:100%;
+  margin-top:20px;
+  border-collapse:collapse;
+}
+
+table th, table td{
+  border:1px solid #ddd;
+  padding:10px;
+  text-align:center;
+}
+
+table th{
+  background:#f2f2f2;
+}
