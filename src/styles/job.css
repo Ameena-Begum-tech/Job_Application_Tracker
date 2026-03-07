@@ -1,43 +1,85 @@
-.job-container{
-  width:600px;
-  margin:60px auto;
-  background:white;
-  padding:30px;
-  border-radius:10px;
-  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+.job-container {
+  width: 600px;
+  margin: 60px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
 .job-container input,
-.job-container select{
-  width:100%;
-  padding:10px;
-  margin:10px 0;
-  border:1px solid #ccc;
-  border-radius:5px;
+.job-container select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
 }
 
-.job-container button{
-  padding:10px 15px;
-  margin-top:10px;
-  background:#007bff;
-  color:white;
-  border:none;
-  border-radius:5px;
-  cursor:pointer;
+.job-container button {
+  padding: 10px 15px;
+  margin-top: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
 }
 
-table{
-  width:100%;
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+table th,
+table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+table th {
+  background: #f2f2f2;
+}
+.filter-bar {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.filter-bar input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.filter-bar select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.filter-bar{
+  display:flex;
+  align-items:center;
+  gap:15px;
   margin-top:20px;
-  border-collapse:collapse;
 }
 
-table th, table td{
-  border:1px solid #ddd;
-  padding:10px;
-  text-align:center;
+.search-input{
+  flex:1;
+  padding:12px;
+  border:1px solid #ccc;
+  border-radius:6px;
+  font-size:14px;
+  min-width:250px;
 }
 
-table th{
-  background:#f2f2f2;
+.status-filter{
+  padding:12px;
+  border:1px solid #ccc;
+  border-radius:6px;
+  font-size:14px;
+  width:200px;
 }
